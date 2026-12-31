@@ -1,0 +1,7 @@
+{
+  "models": {"13m":[8,320,896],"21m":[10,384,1024],"42m":[12,512,1344]},
+  "seed":42, "context":512, "vocab":8192, "sample_mib":128,
+  "batch_tokens":16384, "lr":0.0006, "epochs":4,
+  "gpu_hours":100, "reserve_gib":0.8, "disk_floor":10,
+  "download_gib":1, "wiki_revision":"c295f8620cf6f3f220912b7d6de0f98f4dc4696d"
+}

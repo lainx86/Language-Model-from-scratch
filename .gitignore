@@ -1,0 +1,46 @@
+# Python dan cache lokal
+.venv/
+.uv-cache/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+build/
+dist/
+
+# Konfigurasi lokal dan kredensial
+.env
+.env.*
+!.env.example
+/.aws/
+/.agents/
+/.claude/
+/.codex/
+/skills-lock.json
+.idea/
+.vscode/
+.DS_Store
+
+# Data, checkpoint dan hasil eksperimen
+/data/
+/state/
+/reports/
+/runs/
+/.pipeline.lock
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Hanya paket inference yang siap dibagikan
+/artifacts/*
+!/artifacts/exports/
+/artifacts/exports/*
+!/artifacts/exports/model.safetensors
+!/artifacts/exports/tokenizer.json
+!/artifacts/exports/config.json
+!/artifacts/exports/generation_config.json
+!/artifacts/exports/model_card.md
+!/artifacts/exports/evaluation_report.json

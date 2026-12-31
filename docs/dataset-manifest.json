@@ -1,0 +1,39 @@
+{
+  "wikipedia-train-00000-of-00003.parquet": {
+    "url": "https://huggingface.co/datasets/wikimedia/wikipedia/resolve/c295f8620cf6f3f220912b7d6de0f98f4dc4696d/20231101.id/train-00000-of-00003.parquet",
+    "size": 266839014,
+    "sha": "ff54e23415c8e62cddb75dcb7d5f4ae95ab6868306ea9c4735516381dbb4c559",
+    "license": "CC BY-SA 3.0 / GFDL, lihat Wikimedia Terms of Use"
+  },
+  "wikipedia-train-00001-of-00003.parquet": {
+    "url": "https://huggingface.co/datasets/wikimedia/wikipedia/resolve/c295f8620cf6f3f220912b7d6de0f98f4dc4696d/20231101.id/train-00001-of-00003.parquet",
+    "size": 146487760,
+    "sha": "2c0912b6e653251cbdf93df70ea24e20485744e188887158242d0c493c66c64b",
+    "license": "CC BY-SA 3.0 / GFDL, lihat Wikimedia Terms of Use"
+  },
+  "wikipedia-train-00002-of-00003.parquet": {
+    "url": "https://huggingface.co/datasets/wikimedia/wikipedia/resolve/c295f8620cf6f3f220912b7d6de0f98f4dc4696d/20231101.id/train-00002-of-00003.parquet",
+    "size": 170475025,
+    "sha": "d0894394c5d73624197916f0ca0e1fc8ee4a216d534567e0109e257cbe568df1",
+    "license": "CC BY-SA 3.0 / GFDL, lihat Wikimedia Terms of Use"
+  },
+  "xcopa-test-00000-of-00001.parquet": {
+    "url": "https://huggingface.co/datasets/cambridgeltl/xcopa/resolve/042f78955ba48e6404616762fa6e05e839c3907a/id/test-00000-of-00001.parquet",
+    "size": 42359,
+    "sha": "c4101fb78e943ef6f05d1518a38fa4a46d7a99de180852c896180e89e0088e74",
+    "license": "CC BY 4.0"
+  },
+  "xcopa-validation-00000-of-00001.parquet": {
+    "url": "https://huggingface.co/datasets/cambridgeltl/xcopa/resolve/042f78955ba48e6404616762fa6e05e839c3907a/id/validation-00000-of-00001.parquet",
+    "size": 13249,
+    "sha": "a185b9ddafb7f24578abef913fca1f5f6383d253632bbd42619d267d8f5469b5",
+    "license": "CC BY 4.0"
+  },
+  "ind.bz2": {
+    "url": "https://downloads.tatoeba.org/exports/per_language/ind/ind_sentences_detailed.tsv.bz2",
+    "size": 536656,
+    "sha": "9558aa6c734e24a2d8d047d8c3ea5286fb619c96fa139047e369ad03a2f5fbbc",
+    "license": "CC BY 2.0 FR",
+    "timestamp": 1797918383.2117152
+  }
+}
